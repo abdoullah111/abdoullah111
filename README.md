@@ -33,12 +33,11 @@ Morocco · YouCode – UM6P
 
 [View my GitHub activity](https://github.com/abdoullah111)
 
-<!-- After the first successful Contribution Snake run, uncomment this block.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdoullah111/abdoullah111/output/snake-dark.svg">
   <img alt="Animated snake moving through my GitHub contribution graph" src="https://raw.githubusercontent.com/abdoullah111/abdoullah111/output/snake-light.svg">
 </picture>
--->
+
 
 ## Connect
 
